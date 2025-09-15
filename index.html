@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your App</title>
+    <script src="https://cdn.tailwindcss.com"></script>  <!-- Add this line -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+  <script>
+    tailwind.config = {
+      darkMode: 'class', // Enables dark mode
+      theme: {
+        extend: {
+          colors: {
+            'green-accent': '#15803D', // Deep green for accents
+            'green-dark': '#166534', // Darker green for hover
+          },
+          boxShadow: {
+            'green-glow': '0 0 10px rgba(21, 128, 61, 0.3)', // Subtle green glow for minimalism
+          },
+        }
+      }
+    }
+  </script>
+</html>
